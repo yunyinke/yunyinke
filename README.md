@@ -18,7 +18,7 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
-
+<!--
 ### 📊 GitHub 实时统计 (Stats)
 
 | 📅 贡献统计 | 🏆 语言分布 |
@@ -26,6 +26,7 @@
 | ![yunyinke's Stats](https://github-readme-stats.vercel.app/api?username=yunyinke&show_icons=true&theme=tokyonight&hide_border=true) | ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yunyinke&layout=compact&theme=tokyonight&hide_border=true) |
 
 ---
+-->
 
 ### 📈 提交趋势 (Streak)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=yunyinke&theme=tokyonight&hide_border=true)
